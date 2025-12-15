@@ -1,0 +1,91 @@
+Git & GitHub Fundamentals
+
+This repository documents my Day 1 learning as part of a 135-hour learning journey focused on Generative AI, web development, and software engineering fundamentals.
+On Day 1, I learned the basics of version control and how Git and GitHub are used to manage and share code in real-world projects.
+
+Introduction to Version Control
+
+Version control is a system that helps track changes made to files over time.
+It allows developers to save different versions of their code, go back to previous versions if needed, and work safely without losing data.
+Version control is especially important when multiple people work on the same project, as it helps avoid conflicts and maintains a history of changes.
+
+Introduction to Git
+
+Git is a distributed version control system used to manage source code.
+It allows developers to track changes locally on their computers and record updates through commits.
+Each commit represents a snapshot of the project at a specific point in time, making it easier to review changes and fix mistakes.
+
+Git Repository
+
+A Git repository is a folder that contains a project along with its complete version history.
+Repositories can be local (on a computer) or remote (hosted on platforms like GitHub).
+The repository stores all commits, branches, and files related to the project.
+
+Understanding Commits
+
+A commit is a saved change in Git.
+It records what was changed, when it was changed, and who made the change.
+Commits help track progress and allow developers to understand the evolution of a project.
+
+Introduction to GitHub
+
+GitHub is a cloud-based platform that hosts Git repositories online.
+It allows developers to store code, collaborate with others, and showcase their projects.
+GitHub also provides features like issue tracking, pull requests, and project documentation.
+
+Git vs GitHub
+
+Git is a version control tool that runs locally on a computer.
+GitHub is a platform that hosts Git repositories and provides collaboration features.
+In simple terms, Git manages the code, while GitHub manages the sharing and collaboration of that code.
+
+Basic GitHub Workflow
+
+The basic GitHub workflow involves creating a repository, adding files, committing changes, and pushing them to GitHub.
+This workflow ensures that code changes are saved, tracked, and shared properly.
+
+Introduction to Branches
+
+Branches allow developers to work on new features or experiments without affecting the main codebase.
+The main branch usually contains stable code, while other branches are used for development and testing.
+
+Introduction to GitHub Pages
+
+GitHub Pages is a feature provided by GitHub that allows users to host static websites directly from a repository.
+It is commonly used to deploy personal portfolios, documentation, and project demos.
+
+
+
+
+
+Hands-On Practice
+
+During Day 1, I practiced:
+
+Creating a GitHub repository
+
+Writing a README file
+
+Making initial commits
+
+Exploring GitHub’s interface and features
+
+
+
+
+Project Status
+
+Portfolio website: Planning stage
+
+Deployment: Will be done using GitHub Pages
+
+Repository purpose: Learning and documentation
+
+
+
+
+Key Learnings
+
+Version control is essential for managing code efficiently.
+Git helps track changes locally, while GitHub enables collaboration and project hosting.
+Understanding Git and GitHub is a foundational skill for every software developer.
